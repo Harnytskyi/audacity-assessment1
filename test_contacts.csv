@@ -1,0 +1,31 @@
+id,name,email,phone,city
+1,Daniel Romero,daniel.romero@gmail.com,+34 611 223 344,Madrid
+2,Carmen Vega,carmen.vega@empresa.com,+34 622 334 455,Barcelona
+3,Alberto Navarro,alberto.navarro@hotmail.com,+34 633 445 566,Sevilla
+4,Isabel Ortega,isabel.ortega@gmail.com,+34 644 556 677,Valencia
+5,Daniel Romero,daniel.romero@gmail.com,+34 611 223 344,Madrid
+6,"Vega Castro, Carmen",c.vega@outlook.es,0034 622 33 44 55,Barcelona
+7,Miguel Ángel Cruz,miguel.cruz@empresa.com,+34 655 667 788,Málaga
+8,Paula Iglesias,paula.iglesias@gmail.com,+34 666 778 899,Granada
+9,Miguel A. Cruz,MIGUEL.CRUZ@EMPRESA.COM ,655667788,Málaga
+10,Tomás Herrero,tomas.herrero@uni.es,+34 677 889 900,Salamanca
+11,Isabel Ortega,isabel.ortega@gmail.com,+34 644 556 677,Valencia
+12,Rosa Delgado,rosa.delgado@gmail.com,+34 688 990 011,Murcia
+13,Hugo Marín,hugo.marin@empresa.com,+34 699 001 122,Alicante
+14,"Ortega, Isabel",iortega@acme.es,644 55 66 77,Valencia
+15,Nuria Campos,nuria.campos@gmail.com,+34 611 112 233,Bilbao
+16,Hugo Marin,,0034 699 00 11 22,Alicante
+17,Andrés Prieto,andres.prieto@hotmail.com,+34 622 223 344,Córdoba
+18,Sofía Blanco,sofia.blanco@gmail.com,+34 633 334 455,Madrid
+19,Andy Prieto,aprieto@empresa.com,622223344,Córdoba
+20,Julia Santos,julia.santos@empresa.com,+34 644 445 566,Vigo
+21,Sofia Blanco,sofia.blanco@gmail.com,,Madrid
+22,Marcos Gil,marcos.gil@gmail.com,+34 655 556 677,Palma
+23,Elena Rubio,elena.rubio@outlook.es,+34 666 667 788,Valladolid
+24,Rafael Soto,rafael.soto@empresa.com,+34 677 778 899,Toledo
+25,Nuria C.,ncampos@uni.eus,+34611112233,Bilbao
+26,Clara Ibáñez,clara.ibanez@gmail.com,+34 688 889 900,Zaragoza
+27,Rafael Soto,rafael.soto@empresa.com,+34 677 778 899,Toledo
+28,Víctor Lozano,victor.lozano@hotmail.com,+34 699 990 011,Gijón
+29,Clara Ibañez,,688889900,Zaragoza
+30,Laura Méndez,laura.mendez@gmail.com,+34 611 001 122,Pamplona
